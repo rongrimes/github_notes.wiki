@@ -1,6 +1,7 @@
-# Welcome to the git_instructions wiki!
-`# Welcome to the git_instructions wiki!`
+# github Wiki Markup Cheatsheet
+`# github Wiki Markup Cheatsheet`
 
+## h2
 `## h2`
 
 ### h3
@@ -14,12 +15,12 @@
 _italic_  
 `_italic_`
 
-`
-code line 1  
-code line 2  
-`
+***
 
-`code`
+    code line 1  
+    code line 2  
+
+`(indent 4) code (2 spaces on end)`
 
 ***
 
@@ -38,12 +39,19 @@ code line 2
 
 ***
 
-> Block quote
+> Block quote line 1  
+> Block quote line 2
+
+***
 
 Link: [rongrimes.ca smugmug](https://rongrimes.ca)  
 `[rongrimes.ca smugmug](https://rongrimes.ca)`
 
+***
 
-![Pavlova. Yum.](https://www.rongrimes.ca/Folder/2019/20190206-Pavlova/i-vTdMSCQ/A) 
+### Image
+
+![Himself](https://avatars1.githubusercontent.com/u/9484878?s=460&v=4)  
+`![Github Unicorn](https://github.com/unicorn.png)`
 
 ***
