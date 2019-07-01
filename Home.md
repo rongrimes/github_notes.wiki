@@ -16,11 +16,13 @@ _italic_
 `_italic_`
 
 ***
-
-    code line 1  
-    code line 2  
-
-`(indent 4) code (2 spaces on end)`
+```
+code line 1
+code line 2
+```
+\```
+code...
+\'''
 
 ***
 
@@ -51,7 +53,7 @@ Link: [rongrimes.ca smugmug](https://rongrimes.ca)
 
 ### Image
 
-![Himself](https://avatars1.githubusercontent.com/u/9484878?s=460&v=4)  
+![Himself](https://github.com/unicorn.png)  
 `![Github Unicorn](https://github.com/unicorn.png)`
 
 ***
