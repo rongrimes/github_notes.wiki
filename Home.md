@@ -8,6 +8,15 @@
 `### h3`
 
 ***
+## Text
+To force a new line:
+* Use a blank line (for a new paragraph)
+* Add 2 spaces to end of line for a newline  
+```
+Example: Frog
+             ^^  
+```  
+***
 
 **bold**  
 `**bold**`
