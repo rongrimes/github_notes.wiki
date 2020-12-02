@@ -55,8 +55,8 @@ code...
 
 ***
 
-Link: [rongrimes.ca smugmug](https://rongrimes.ca)  
-`[rongrimes.ca smugmug](https://rongrimes.ca)`
+Link: [rongrimes.ca smugmug](http://rongrimes.ca)  
+`[rongrimes.ca smugmug](http://rongrimes.ca)`
 
 ***
 
