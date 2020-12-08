@@ -1,3 +1,13 @@
+# github Development Notes
+
+[rongrimes.ca smugmug](http://rongrimes.ca)
+
+1. [[github Wiki Markup Cheatsheet|github-wiki-markup-cheatsheet]] https://github.com/rongrimes/github_notes/wiki/Home/_edit#github-wiki-markup-cheatsheet
+1. [Using a Python Virtual Environment](http://localhost)
+1. [Building a Django project.](http://localhost)
+
+***
+
 # github Wiki Markup Cheatsheet
 `# github Wiki Markup Cheatsheet`
 
