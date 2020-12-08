@@ -60,6 +60,11 @@ Link: [rongrimes.ca smugmug](http://rongrimes.ca)
 
 ***
 
+### Horizontal Line
+`***`
+
+***
+
 ### Image
 
 ![Himself](https://github.com/unicorn.png)  
