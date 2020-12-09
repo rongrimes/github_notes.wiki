@@ -1,8 +1,8 @@
 # github Development Notes
 
 1. [github Wiki Markup Cheatsheet](#github-wiki-markup-cheatsheet)
-1. [Using a Python Virtual Environment](http://localhost)
-1. [Building a Django project.](http://localhost)
+1. [Using a Python Virtual Environment](../../wiki/Python-Virtual-Environment)
+1. [Building a Django project.](../../wiki/DjangoProject)
 
 ***
 
