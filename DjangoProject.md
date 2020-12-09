@@ -8,7 +8,7 @@ Main sources:
 ***
 
 ## Python/Django Virtual Environments
-See [Python Virtual Environment](../Python-Virtual-Environment)
+See [Python Virtual Environment](Python-Virtual-Environment)
 
 ## Django Installation
 
