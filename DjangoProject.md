@@ -13,4 +13,20 @@ See [Python Virtual Environment](Python-Virtual-Environment)
 ***
 
 ## Django Installation
+`pip3 install django`  
 
+Can install as:
+`pip3 install django==2.0.*`
+
+***
+
+## New Project
+`django-admin startproject myname`
+
+***
+
+## Start server
+`python3 manage.py runserver 0:8000`  for all sites.
+Will need to edit `settings.py` to allow any foreign hosts.
+
+***
