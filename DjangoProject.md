@@ -1,11 +1,4 @@
 # Django Project
-## Contents
-1. [git/github: Guidlelines for registering and maintaining a project](#gitgithub-guidlelines-for-registering-and-maintaining-a-project)
-1. [wiki: github Wiki Markup Cheatsheet](../../github_notes/wiki#github-wiki-markup-cheatsheet)
-1. [Using a Python Virtual Environment](Python-Virtual-Environment)
-1. [Building a Django project](DjangoProject)
-
-***
 
 This file describes the steps to build a django project and is a set of "cheat" notes to save my poor ailing memory cells.
 
