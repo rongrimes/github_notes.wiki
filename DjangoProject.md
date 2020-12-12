@@ -12,8 +12,9 @@ See [Python Virtual Environment](Python-Virtual-Environment)
 
 ***
 
-## Django Installation
+## Django Installations
 `pip3 install django`  
+`pip install Pillow`
 
 Can install as:
 `pip3 install django==2.0.*`
@@ -28,9 +29,21 @@ Can install as:
 `python manage.py migrate`
 ***
 
-## Start server
-`python3 manage.py runserver 0:8000`  for all sites.
-Will need to edit `settings.py` to allow any foreign hosts.
+## Prepare server
+### settings.py
+`settings.py`: Edit  to allow any foreign hosts in ALLOWED_HOSTS:  
+`ALLOWED_HOSTS = ["localhost", "192.168.1.88"]`    - adjust IP address(es)
+
+At end of `settings.py`, add:
+```
+MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+MEDIA_URL = '/media/'     # widely used dir name.
+```
+
+### Start server
+`python3 manage.py runserver 0:8000`  for all sites.  
+
+
 ***
 ## Edit urls.py files to add pages
 
@@ -51,18 +64,31 @@ Reply with `count.html`.
 ***
 ## Create django apps
 `python manage.py startapp app1`
- &nbsp; &nbsp; &nbsp; ... where app1, app2 are apps to be created.
+ &nbsp; &nbsp; &nbsp; ... where app1, app2 (`jobs`) are apps to be created.
 
 ***
 ## Create _model_ files for web pages
 A model is the "layout" for an app.  
-See `models.py` in the apps folder.  
+See `models.py` in the apps folder (`jobs`).  
 Use for data values...  
 ```
 from django.db import models
 class Job(models.Model):
-   image = models.ImmageField(upload_to=")
+   image = models.ImageFie1d(upload_to='images/')
+   summary = models.CharField(max_1ength=200)
 ```
 See [Model f‌ield reference](https://docs.djangoproject.com) for field types in Django project.
 
-***  
+***
+## Update settings.py
+In INSTALLED_APPS, add new app name (job)
+```
+INSTALLED_APPS = [
+'jobs.apps.JobsConfig', # new line: <app>.apps.<class from apps.py>
+'django.contrib.admin',
+'django.contrib.auth',
+```
+
+## Update new app/model
+`python manage.py makemigrations`  
+`python manage.py migrate`  
