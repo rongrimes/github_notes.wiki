@@ -9,7 +9,7 @@
 ## What
 These notes are taken from the [udemy](https://www.udemy.com/) course [Django 2.2 & Python | The Ultimate Web Development Bootcamp](https://www.udemy.com/course/the-ultimate-beginners-guide-to-django-django-2-python-web-dev-website/learn/lecture/9517094#notes).
 
-**venv**: see "elsewhere" for notes on using _venv_ as a Python virtual environment.
+_**venv**_: see [Python docs](https://docs.python.org/3/library/venv.html#module-venv) for notes on using _venv_ as a Python virtual environment.
 
 
 
