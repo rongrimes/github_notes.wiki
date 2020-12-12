@@ -1,6 +1,13 @@
 # Django Project
+## Contents
+1. [git/github: Guidlelines for registering and maintaining a project](#gitgithub-guidlelines-for-registering-and-maintaining-a-project)
+1. [wiki: github Wiki Markup Cheatsheet](../../github_notes/wiki#github-wiki-markup-cheatsheet)
+1. [Using a Python Virtual Environment](Python-Virtual-Environment)
+1. [Building a Django project](DjangoProject)
 
-This file is a set of "cheat" notes to save my poor ailing memory cells.
+***
+
+This file describes the steps to build a django project and is a set of "cheat" notes to save my poor ailing memory cells.
 
 Main sources:
 * [Django & Python | The Ultimate Web Development Bootcamp](https://www.udemy.com/course/the-ultimate-beginners-guide-to-django-django-2-python-web-dev-website/) from [Udemy](https://www.udemy.com/) (December 2020)
