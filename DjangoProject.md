@@ -99,6 +99,15 @@ INSTALLED_APPS = [
 `python manage.py createsuperuser`  
 
 ***
-## admin login
-Use URL: `https://192.168.x.x:8000/admin`
+## admin update
+In <app>/admin.py (e.g. jobs/admin.py), add:
+```
+from django.contrib import admin
+
+# Register your models here.
+from .models import Job
+admin.site.register(Job)
+```
+
+To see, use URL: `https://192.168.x.x:8000/admin`
 ***
