@@ -41,8 +41,9 @@ MEDIA_URL = '/media/'     # widely used dir name.
 ```
 
 ### Start server
-`python3 manage.py runserver 0:8000`  for all sites.  
+`python3 manage.py runserver 0:8000`  for all sites.
 
+See output at: `https://192.168.x.x:8000`
 
 ***
 ## Edit urls.py files to add pages
@@ -88,7 +89,17 @@ INSTALLED_APPS = [
 'django.contrib.admin',
 'django.contrib.auth',
 ```
-
+***
 ## Update new app/model
 `python manage.py makemigrations`  
 `python manage.py migrate`  
+
+***
+## Create Superuser
+`python manage.py createsuperuser`  
+
+***
+## admin login
+`python manage.py 
+See output at: `https://192.168.x.x:8000/admin`
+***
