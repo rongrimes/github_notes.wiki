@@ -100,6 +100,5 @@ INSTALLED_APPS = [
 
 ***
 ## admin login
-`python manage.py 
-See output at: `https://192.168.x.x:8000/admin`
+Use URL: `https://192.168.x.x:8000/admin`
 ***
