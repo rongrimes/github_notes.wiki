@@ -111,3 +111,19 @@ admin.site.register(Job)
 
 To see, use URL: `https://192.168.x.x:8000/admin`
 ***
+# Make Media files visible
+Edit `urls.py`:
+```
+urlpatterns = [
+path('admin/', admin.site.urls),
+] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+```
+... and add ...
+```
+from django.conf import settings  # imports MEDIA_URL, MEDIA_ROOT from my settings.py file
+from django.conf.urls.static import static
+```
+***
+# Install Postgres
+`pip install psycopg2-binary`
+***
