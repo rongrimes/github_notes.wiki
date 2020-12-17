@@ -124,6 +124,10 @@ from django.conf import settings  # imports MEDIA_URL, MEDIA_ROOT from my settin
 from django.conf.urls.static import static
 ```
 ***
-# Install Postgres
+# Install and Prep Postgres
+For Raspberry Pi installation, see: [How to Install PostgreSQL on Raspberry Pi](https://manjaro.site/how-to-install-postgresql-on-raspberry-pi/)
+
+## Note:
+Need to install a linker between postgres and django:  
 `pip install psycopg2-binary`
 ***
