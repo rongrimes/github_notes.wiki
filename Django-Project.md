@@ -174,8 +174,7 @@ DATABASES = {
         'POST': '5432',
     }
 }
-
-Run migrate:  
-`python manage.py migrate` (makemigrations unnecessary since no new code)
-
 ```
+Run migrate:  
+`python manage.py migrate` (`makemigrations` unnecessary since no new code)
+
