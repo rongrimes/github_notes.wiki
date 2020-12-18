@@ -14,10 +14,16 @@ See [Python Virtual Environment](Python-Virtual-Environment)
 
 ## Django Installations
 `pip3 install django`  
+Can install as:  
+`pip3 install django==2.0.*`
+
+Add the Python Imaging Library for image processing capabilities:  
 `pip install Pillow`
 
-Can install as:
-`pip3 install django==2.0.*`
+Linker between postgres and django:  
+`pip install psycopg2-binary`
+
+
 
 ***
 
@@ -127,7 +133,51 @@ from django.conf.urls.static import static
 # Install and Prep Postgres
 For Raspberry Pi installation, see: [How to Install PostgreSQL on Raspberry Pi](https://manjaro.site/how-to-install-postgresql-on-raspberry-pi/)
 
+In general (for Ubuntu/Debian/Raspberry Pi):
+```
+sudo apt-get update
+sudo apt-get install postgresql postgresql-contrib
+sudo -u postgres psql
+```
+
 ## Note:
-Need to install a linker between postgres and django:  
+Install a linker between postgres and django (if not already done):  
 `pip install psycopg2-binary`
 ***
+
+## Check installation
+List users:
+`postgres=# \du` to list users.
+
+## Set password
+`postgres=# \password postgres`
+
+## Create Database (1 per project)
+`postgres=# CREATE DATABASE portfoliodb;`
+
+## List databases
+`postgres=# \l`
+
+All done; exit the database:  
+`postgres=# \q`
+***
+
+# Update Database section in settings.py
+```
+DATABASES = {
+    'default': {
+#       'ENGINE': 'django.db.backends.sqlite3',
+#       'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'portfoliodb',
+        'USER': 'postgres',
+        'PASSWORD': 'frog1234',
+        'HOST': 'localhost',
+        'POST': '5432',
+    }
+}
+
+Run migrate:  
+`python manage.py migrate` (makemigrations unnecessary since no new code)
+
+```
