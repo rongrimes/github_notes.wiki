@@ -1,5 +1,3 @@
-# Django Project
-
 This file describes the steps to build a django project and is a set of "cheat" notes to save my poor ailing memory cells.
 
 Main sources:
