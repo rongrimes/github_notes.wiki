@@ -2,33 +2,30 @@ This file describes the steps to build a django project and is a set of "cheat" 
 
 Main sources:
 * [Django & Python | The Ultimate Web Development Bootcamp](https://www.udemy.com/course/the-ultimate-beginners-guide-to-django-django-2-python-web-dev-website/) from [Udemy](https://www.udemy.com/) (December 2020)
-
 ***
 
-## Python/Django Virtual Environments
+## Install Python (+Django) Virtual Environment
 See [Python Virtual Environment](Python-Virtual-Environment)
-
 ***
 
-## Django Installations
-`pip3 install django`  
+## Django Installation
+This section presumes we're in a virtual environment.
+ 
+`pip install django`  
 Can install as:  
-`pip3 install django==2.0.*`
+`pip install django==2.0.*`
 
 Add the Python Imaging Library for image processing capabilities:  
 `pip install Pillow`
 
 Linker between postgres and django:  
 `pip install psycopg2-binary`
-
-
-
 ***
 
-## New Project
+## Create a new project
 `django-admin startproject myname`
-
 ***
+
 ## Fix Migrations
 `python manage.py migrate`
 ***
@@ -50,6 +47,11 @@ MEDIA_URL = '/media/'     # widely used dir name.
 See output at: `https://192.168.x.x:8000`
 
 ***
+## Create Superuser (if required)
+`python manage.py createsuperuser`  
+
+***
+# Building Pages and Apps
 ## Edit urls.py files to add pages
 
 ## Create _template_ files for web pages
@@ -67,13 +69,14 @@ Use _**form**_ pages for input.
 ```
 Reply with `count.html`.
 ***
+
 ## Create django apps
 `python manage.py startapp app1`
- &nbsp; &nbsp; &nbsp; ... where app1, app2 (`jobs`) are apps to be created.
+ &nbsp; &nbsp; &nbsp; ... where app1 is the app to be created.
 
 ***
 ## Create _model_ files for web pages
-A model is the "layout" for an app.  
+A model is the database "layout" for an app.  
 See `models.py` in the apps folder (`jobs`).  
 Use for data values...  
 ```
@@ -89,18 +92,16 @@ See [Model f‌ield reference](https://docs.djangoproject.com) for field types i
 In INSTALLED_APPS, add new app name (job)
 ```
 INSTALLED_APPS = [
-'jobs.apps.JobsConfig', # new line: <app>.apps.<class from apps.py>
+'jobs.apps.JobsConfig', # new line: <app>.apps.<new-config-pgm>
 'django.contrib.admin',
 'django.contrib.auth',
 ```
+
+When makemigrations gets run, <app>/apps.py updated to include the 'new-config-pgm' file.
 ***
 ## Update new app/model
 `python manage.py makemigrations`  
 `python manage.py migrate`  
-
-***
-## Create Superuser
-`python manage.py createsuperuser`  
 
 ***
 ## admin update
