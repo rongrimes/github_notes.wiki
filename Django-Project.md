@@ -64,7 +64,7 @@ urlpatterns = [
 ]
 ```
 where:  
-**hello**: python program with entry points.
+[**hello**](hello.py): python program with entry points.
 ***
 
 ## Create _template_ files for web pages
