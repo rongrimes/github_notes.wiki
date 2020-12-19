@@ -97,7 +97,7 @@ INSTALLED_APPS = [
 'django.contrib.auth',
 ```
 
-When makemigrations gets run, <app>/apps.py updated to include the 'new-config-pgm' file.
+When makemigrations gets run, <app>/apps.py is updated to include the class <app><Config> [first letter capitalized, e.g. BlogConfig]. This config class & the name in settings.py must match. If not matching, either location can be updated to have the two values match.
 ***
 ## Update new app/model
 `python manage.py makemigrations`  
