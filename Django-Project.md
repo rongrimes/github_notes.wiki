@@ -53,6 +53,19 @@ See output at: `https://192.168.x.x:8000`
 ***
 # Building Pages and Apps
 ## Edit urls.py files to add pages
+```
+from . import hello
+urlpatterns = [
+#   path('admin/', admin.site.urls),
+    path('', hello.hello, name="home"),
+    path('home/', hello.hello, name="home"),
+    path('count/', hello.count, name="mycount"),
+    path('about/', hello.about, name="about"),
+]
+```
+where:  
+**hello**: python program with entry points.
+***
 
 ## Create _template_ files for web pages
 Use _**form**_ pages for input.
