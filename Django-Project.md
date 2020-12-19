@@ -79,7 +79,7 @@ Use for data values...
 ```
 from django.db import models
 class Job(models.Model):
-   image = models.ImageFie1d(upload_to='images/')
+   image = models.ImageField(upload_to='images/')
    summary = models.CharField(max_1ength=200)
 ```
 See [Model f‌ield reference](https://docs.djangoproject.com) for field types in Django project.
