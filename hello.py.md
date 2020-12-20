@@ -1,5 +1,9 @@
 ```
 #!/usr/bin/python3
+# Django web program
+# File located (in a Django file structure): example-project/example/hello.py
+# wiki ref: Thif file linked from _Django Project_
+
 from django.http import HttpResponse
 from django.shortcuts import render
 import operator
