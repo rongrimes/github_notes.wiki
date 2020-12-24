@@ -196,7 +196,7 @@ Run migrate:
 ***
 # Building output
 ## Build a Home page
-1. Use views.py. Generally, use <proj>/app/views.py
+1. Use `views.py`. Generally, use <proj>/app/views.py.
 ```
 from django.shortcuts import render
 
@@ -214,7 +214,7 @@ home.html:
 Note:
 1. The "templates engine" knows to look through the apps for templates directories, and looks for html files in these directories. Hence the redundant <app> name is useful in the tree structure.
 1. This html file is a template file and uses template metalanguage (`{{ }}`, `(% %}` etc.)
-1. The class builds files here using [Bootstrap](https://getbootstrap.com/) sample files.
+1. The Django class builds files here using [Bootstrap](https://getbootstrap.com/) sample files. (It was a very heuristic approach an not worth documenting.)
 
 ## Edit \<proj\>/\<proj\>/urls.py
 Add:
@@ -222,6 +222,6 @@ Add:
 import <app>.views
 urlpatterns = [ I
     path('admin/', admin.site.urls),
-    path(", <app>.views.home, name='home"),  # << add this line
+    path(", <app>.views.home, name='home"),  # << add this line, where .home is a function in `views.py`.
      ]
 ```
