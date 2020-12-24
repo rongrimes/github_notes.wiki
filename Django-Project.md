@@ -192,3 +192,36 @@ DATABASES = {
 Run migrate:  
 `python manage.py migrate` (`makemigrations` unnecessary since no new code)
 
+***
+***
+# Building output
+## Build a Home page
+1. Use views.py. Generally, use <proj>/app/views.py
+```
+from django.shortcuts import render
+
+def home(request):
+    return render(request, 'home.html')
+```
+home.html:
+1. Create directory: \<app\>/templates/<app>/.
+1. Create `home.html` (file name is illustrative only & can be any name).
+```
+<head></head>
+<body>Bleat!</body>
+```
+
+Note:
+1. The "templates engine" knows to look through the apps for templates directories, and looks for html files in these directories. Hence the redundant <app> name is useful in the tree structure.
+1. This html file is a template file and uses template metalanguage (`{{ }}`, `(% %}` etc.)
+1. The class builds files here using [Bootstrap](https://getbootstrap.com/) sample files.
+
+## Edit \<proj\>/\<proj\>/urls.py
+Add:
+```
+import <app>.views
+urlpatterns = [ I
+    path('admin/', admin.site.urls),
+    path(", <app>.views.home, name='home"),  # << add this line
+     ]
+```
