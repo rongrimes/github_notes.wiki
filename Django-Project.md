@@ -196,12 +196,12 @@ Run migrate:
 ***
 # Building output
 ## Build a Home page
-1. Use `views.py`. Generally, use <proj>/app/views.py.
+1. Use `views.py`. Generally, use \<proj\>/app/views.py.
 ```
 from django.shortcuts import render
 
 def home(request):
-    return render(request, 'home.html')
+    return render(request, 'jobs/home.html')
 ```
 home.html:
 1. Create directory: \<app\>/templates/<app>/.
