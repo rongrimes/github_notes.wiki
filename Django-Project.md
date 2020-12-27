@@ -234,3 +234,17 @@ urlpatterns = [ I
     path(", <app>.views.home, name='home"),  # << add this line, where .home is a function in `views.py`.
      ]
 ```
+
+***
+## Chaining urls.py
+
+Chain `/proj/proj/urls.py` to app `/proj/app/urls.py` with:
+```
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path(", jobs.views.home, name='home'),
+    path('blog/', include('blog.urls')),   # <<< chain with this line
+     ]
+```
+
+***
