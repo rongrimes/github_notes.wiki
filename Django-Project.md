@@ -199,22 +199,31 @@ Run migrate:
 1. Use `views.py`. Generally, use \<proj\>/app/views.py.
 ```
 from django.shortcuts import render
+from .models import Job    # (Job, jobs) is an (example) class in models.py
 
 def home(request):
-    return render(request, 'jobs/home.html')
+    jobs = Job.objects
+    return render(request, 'jobs/home.html', {"jobs":jobs})
 ```
 home.html:
 1. Create directory: \<app\>/templates/<app>/.
 1. Create `home.html` (file name is illustrative only & can be any name).
 ```
 <head></head>
-<body>Bleat!</body>
+<body>
+{% for job in jobs %}
+<p>
+{% job.summary %}<br/>
+<img src="{{ job.image.url }}" /> 
+%} 
+{% endfor %}
+</body>
 ```
 
 Note:
 1. The "templates engine" knows to look through the apps for templates directories, and looks for html files in these directories. Hence the redundant <app> name is useful in the tree structure.
-1. This html file is a template file and uses template metalanguage (`{{ }}`, `(% %}` etc.)
-1. The Django class builds files here using [Bootstrap](https://getbootstrap.com/) sample files. (It was a very heuristic approach an not worth documenting.)
+1. This html file is a template file and uses template metalanguage (`{{ }}`, `{% %}` etc.)
+1. The Django class builds files here using [Bootstrap](https://getbootstrap.com/) sample files. (It was a very heuristic approach and not worth documenting.)
 
 ## Edit \<proj\>/\<proj\>/urls.py
 Add:
