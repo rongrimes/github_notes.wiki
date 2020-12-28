@@ -268,7 +268,7 @@ def allblogs(request):
     return render(request, 'blog/allblogs.html')   # this file lives at: /proj/app/templates/app/*.html
 ```
 ***
-### Note: Remove "favicon.ico not found" message in manage.py runserver
+### Note: Remove `favicon.ico not found` message in `manage.py runserver`
 Add to /proj/proj/urls.py
 ```
 from django.http import HttpResponse
@@ -282,4 +282,15 @@ urlpatterns = [
 ] 
 ``` 
 ref: [WARNING Not Found: /favicon.ico](https://stackoverflow.com/questions/9371378/warning-not-found-favicon-ico) - see answer by Ryan Dines
+***
+### Further processing in `models.py`
+In models.py, in `class Blog` add:
+```
+def summary(self)
+    return self.body[:100] # returns 1st 100 chars (or fewer)
+```
+Use in home.html
+```
+{{ blog.summary }}
+```
 ***
