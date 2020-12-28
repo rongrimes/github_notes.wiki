@@ -240,11 +240,46 @@ urlpatterns = [ I
 
 Chain `/proj/proj/urls.py` to app `/proj/app/urls.py` with:
 ```
+from django.urls import path, include             # append "include"
+...
+from
 urlpatterns = [
     path('admin/', admin.site.urls),
     path(", jobs.views.home, name='home'),
     path('blog/', include('blog.urls')),   # <<< chain with this line
      ]
 ```
+... then:
+1. Copy `/proj/proj/urls.py` to app `/proj/app/urls.py`
+1. Edit `/proj/app/urls.py` to look like:
+```
+from django.urls import path
+from . import views
 
+urlpatterns = [
+    path('', views.allblogs, name='allblogs'),
+     ]
+```
+
+#### Note: `/proj/app/views.py` appears as:
+```
+from django.shortcuts import render
+def allblogs(request):
+    return render(request, 'blog/allblogs.html')   # this file lives at: /proj/app/templates/app/*.html
+```
+***
+### Note: Remove "favicon.ico not found" message in manage.py runserver
+Add to /proj/proj/urls.py
+```
+from django.http import HttpResponse
+
+def okay(request):
+    return HttpResponse('pretend-binary-data-here', content_type='image/jpeg')
+
+urlpatterns = [
+    path('favicon.ico', okay),
+    ...
+] 
+``` 
+ref: [WARNING Not Found: /favicon.ico](https://stackoverflow.com/questions/9371378/warning-not-found-favicon-ico) - see answer by Ryan Dines
 ***
