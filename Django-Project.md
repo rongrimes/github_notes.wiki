@@ -297,3 +297,21 @@ Use in home.html
 {{ blog.summary }}
 ```
 ***
+### Adding subsequent pages after the first page
+This code enables the django app to respond to a url of the form:  
+ &nbsp; &nbsp; &nbsp; `https://host/blog/1`   (where 1, 2, 3... is a key to retrieve the blog record.)
+  
+In `proj/app/urls.py`, add (along the lines of):
+```
+   path('<int:blog_id>/'/, views.detail, name:'detail') ,
+```
+Then in proj/app/views.py, add:
+```
+from django.shortcuts import render, get_object_or_404    # add get_object...
+
+def detail(request, blog_id):                            # it appears "blog_id" must match name in the path statement 
+    detailblog = get_object_or_404(Blog, pk=blog_id)     # pk is the public key to retrieve the desired object
+    return render(request, 'blog/detail.htm1', {'blog':detailblog})
+```
+... and render detailblog in `proj/app/templates/app/detail.html`  (app = "blog" in this example).
+***
