@@ -286,6 +286,9 @@ ref: [WARNING Not Found: /favicon.ico](https://stackoverflow.com/questions/93713
 ### Further processing in `models.py`
 In models.py, in `class Blog` add:
 ```
+def __str__(self)
+    return self.title # returns .title as object name
+
 def summary(self)
     return self.body[:100] # returns 1st 100 chars (or fewer)
 ```
