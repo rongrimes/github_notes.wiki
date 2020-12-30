@@ -35,8 +35,16 @@ Linker between postgres and django:
 `settings.py`: Edit  to allow any foreign hosts in ALLOWED_HOSTS:  
 `ALLOWED_HOSTS = ["localhost", "192.168.1.88"]`    - adjust IP address(es)
 
+#### Media, Static files
 At end of `settings.py`, add:
 ```
+STATICFILES_DIRS = [
+os.path.join(BASE_DIR, 'portfolio/statiC/')
+]
+
+STATIC_ROOT = os.path.join(BASE_DIR, 'static')
+STATIC_URL = '/static/'     # widely used dir name.
+
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 MEDIA_URL = '/media/'     # widely used dir name.
 ```
@@ -315,3 +323,17 @@ def detail(request, blog_id):                            # it appears "blog_id" 
 ```
 ... and render detailblog in `proj/app/templates/app/detail.html`  (app = "blog" in this example).
 ***
+### Editing template files to access static files
+At the top of a template file, add:
+```
+<!doctype html>
+<htm1 lang=”en”>
+{% load staticfiles %}  <!-- <<<<< add this line -->
+<head>
+...
+```
+To access static files, use the expression:
+```
+<a c1ass="nav—item" href='{% static "myfile.txt" %}'>Resume</a>
+```
+*** 
