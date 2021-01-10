@@ -13,7 +13,7 @@ This section presumes we're in a virtual environment.
  
 `pip install django`  
 Can install as:  
-`pip install django==2.0.*`
+`pip install django==2.2.*`
 
 Add the Python Imaging Library for image processing capabilities:  
 `pip install Pillow`
@@ -36,10 +36,17 @@ Linker between postgres and django:
 `ALLOWED_HOSTS = ["localhost", "192.168.1.88"]`    - adjust IP address(es)
 
 #### Media, Static files
-At end of `settings.py`, add:
+
+Locate "site wide" static files in:  
+`proj/static/...`
+
+Locate application static files in:  
+`proj/app/static/...`
+
+For app static files, add at end of `settings.py`:
 ```
 STATICFILES_DIRS = [
-os.path.join(BASE_DIR, 'portfolio/statiC/')
+os.path.join(BASE_DIR, 'app/static/')
 ]
 
 STATIC_ROOT = os.path.join(BASE_DIR, 'static')
@@ -48,6 +55,11 @@ STATIC_URL = '/static/'     # widely used dir name.
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 MEDIA_URL = '/media/'     # widely used dir name.
 ```
+
+After change in static files, run:  
+```python manage.py collectstatic```
+
+This command copies static files into the BASE_DIR (`proj/static`). [Not clear as to the value of this...]
 
 ### Start server
 `python3 manage.py runserver 0:8000`  for all sites.
