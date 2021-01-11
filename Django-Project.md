@@ -245,6 +245,10 @@ Note:
 1. This html file is a template file and uses template metalanguage (`{{ }}`, `{% %}` etc.)
 1. The Django class builds files here using [Bootstrap](https://getbootstrap.com/) sample files. (It was a very heuristic approach and not worth documenting.)
 
+### Template Values
+`{% url 'home' %}` : creates link to home site  
+`{% static 'file.jpg' %}` : retrieves a static file
+
 ## Edit \<proj\>/\<proj\>/urls.py
 Add:
 ```
