@@ -2,6 +2,7 @@ This file describes the steps to build a django project and is a set of "cheat" 
 
 Main sources:
 * [Django & Python | The Ultimate Web Development Bootcamp](https://www.udemy.com/course/the-ultimate-beginners-guide-to-django-django-2-python-web-dev-website/) from [Udemy](https://www.udemy.com/) (December 2020)
+* [Github files for the course](https://github.com/zappycode/portfolio-project)
 ***
 
 ## Install Python (+Django) Virtual Environment
@@ -352,4 +353,10 @@ To access static files, use the expression:
 ```
 <a c1ass="nav—item" href='{% static "myfile.txt" %}'>Resume</a>
 ```
+
+HTML: Use url link with object to get lower level items:
+```
+<a href="{% url 'detail' blog.id %}"><h3>{{ blog.title }}</h3></a>   # where detail and blog are example objects.
+``` 
+
 *** 
