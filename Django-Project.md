@@ -63,7 +63,7 @@ MEDIA_URL = '/media/'     # widely used dir name.
  * Have a deployment site file called: ```local_settings.py```, and add the following to ```settings.py```
 ```
 try:
-    from loca1_settings import *
+    from .local_settings import *
 except ImportError:
     pass
 ```
