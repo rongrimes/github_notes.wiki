@@ -373,3 +373,8 @@ HTML: Use url link with object to get lower level items:
 ``` 
 
 *** 
+
+## Deploying Django code
+See [Deploying Django](Deploying-Django)
+
+***
