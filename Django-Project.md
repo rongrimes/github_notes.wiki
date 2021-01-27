@@ -31,7 +31,7 @@ Linker between postgres and django:
 `python manage.py migrate`
 ***
 
-## Prepare server
+## Prepare server: settings.py notes
 ### settings.py
 `settings.py`: Edit  to allow any foreign hosts in ALLOWED_HOSTS:  
 `ALLOWED_HOSTS = ["localhost", "192.168.1.88"]`    - adjust IP address(es)
@@ -57,7 +57,20 @@ MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 MEDIA_URL = '/media/'     # widely used dir name.
 ```
 
-After change in static files, run:  
+#### Security Considerations
+ * ```settings.py``` contains passwords and stuff.
+ * The file settings.py contains stuff that can appear on _github_ - that is development stuff only and is OK to be public.
+ * Have a deployment site file called: ```local_settings.py```, and add the following to ```settings.py```
+```
+try:
+    from loca1_settings import *
+except ImportError:
+    pass
+```
+In effect, ```local_settings.py``` has the secret variables and overwrites what is found in ```settings.py```
+
+#### Install Changes
+After the change in static files, run:  
 ```python manage.py collectstatic```
 
 This command copies static files into the BASE_DIR (`proj/static`). [Not clear as to the value of this...]
