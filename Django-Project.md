@@ -75,16 +75,16 @@ After the change in static files, run:
 
 This command copies static files into the BASE_DIR (`proj/static`). [Not clear as to the value of this...]
 
+### Create Superuser
+`python manage.py createsuperuser`  
+
 ### Start server
 `python3 manage.py runserver 0:8000`  for all sites.
 
 See output at: `https://192.168.x.x:8000`
 
 ***
-## Create Superuser (if required)
-`python manage.py createsuperuser`  
 
-***
 # Building Pages and Apps
 ## Edit urls.py files to add pages
 ```
