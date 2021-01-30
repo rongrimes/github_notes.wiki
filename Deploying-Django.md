@@ -31,10 +31,17 @@ Follow notes as on the development server:
 . example: folder structure might be: `test-proj/test/...`. Here `proj` name is: `test`.  
 1. Test the server (`http://...`). (Likely that static content might not appear... OK for now!))
 
-## systemctl files for running Gunicorn
+### systemctl files for running Gunicorn
 1. Build ['/etc/systemd/system/gunicorn.service'](Build-gunicorn.service-file)
-1. 
+1. Start gunicorn:  
+`sudo systemctl start gunicorn`  
+`sudo systemctl enable gunicorn`
+1. Get gunicorn status: `sudo systemctl status gunicorn` (should look good!)
+1. Check existence of file: `~/proj-proj/project.sock` (created by gunicorn, I guess).
 
-Alternatively:
+### Alternatively:
 * Follow _Gunicorn_ content in [How To Set Up Django with Postgres, Nginx, and Gunicorn on Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-20-04)
 
+
+## Conf‌igure Nginx to Proxy Pass to Gunicorn
+... developing
