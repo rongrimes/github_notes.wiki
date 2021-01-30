@@ -69,14 +69,14 @@ except ImportError:
 ```
 In effect, ```local_settings.py``` has the secret variables and overwrites what is found in ```settings.py```
 
-#### Install Changes
+### Create Superuser
+`python manage.py createsuperuser`  
+
+### collectstatic
 After the change in static files, run:  
 ```python manage.py collectstatic```
 
 This command copies static files into the BASE_DIR (`proj/static`). [Not clear as to the value of this...]
-
-### Create Superuser
-`python manage.py createsuperuser`  
 
 ### Start server
 `python3 manage.py runserver 0:8000`  for all sites.
