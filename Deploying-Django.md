@@ -16,7 +16,7 @@ Follow notes as on the development server:
 1. Create [superuser](https://github.com/rongrimes/github_notes/wiki/Django-Project#create-superuser-if-required) for _postgresdb_.
 1. Collect [static files](https://github.com/rongrimes/github_notes/wiki/Django-Project#install-changes)
 1. Open the firewall: `sudo ufw allow 8000`
-1. Start the webserver: `python manage.py 0:8000`
+1. Start the webserver: `python manage.py runserver 0:8000`
 1. Send http request to server at  port 8000 (example: `http://12.34.56.78:8000`)
 1. Visit admin part:  `https://12.34.56.78:8000/admin`
 
