@@ -44,4 +44,38 @@ Follow notes as on the development server:
 
 
 ## Conf‌igure Nginx to Proxy Pass to Gunicorn
-... developing
+[from [How To Set Up Django with Postgres, Nginx, and Gunicorn on Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-20-04)]
+
+Create: /etc/nginx/sites-available/project
+
+```
+server {
+
+  listen 80;
+  server xx.xx.xx.xx;
+  location = /favicon.ico { access_log off; log_not_found off; }
+  location /static/ {
+    root /home/myuser/proj-proj/:
+  }
+  location / { 
+    include proxy_params;
+  proxy_pass http://unix:/home/myuser/myproject-proj/myproject.sock;
+  }
+}
+```
+
+1. `sudo ln -s /etc/nginx/sites—available/myproject /etc/nginx/sites—enabled`
+1. `sudo nginx —t`
+1. `sudo systemctl restart nginx`
+1. `sudo sfw delete allow 8000`
+1. `sudo ufw allow 'Nginx Full'`
+
+### Reset debug flag
+1. Edit local_settings.py.
+1. Add line at end of file:   
+`DEBUG = False`
+1. Restart gunicorn:  
+`sudo systemctl restart gunicorn`
+1. Restart: `sudo nginx —t && sudo systemctl restart nginx`
+
+
