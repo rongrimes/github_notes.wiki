@@ -20,6 +20,16 @@ These notes are taken from the [udemy](https://www.udemy.com/) course [Django 2.
 `deactivate`
 
 ***
+## Carrying a Virtual environment from one platform to another using github
+On the development (first) server (in the top directory of the project, and in the virtual environment):
+1. `pip freeze > requirements.txt`
+1. Add to git tracking (`git add requirements.txt`, _commit_, _push_)
+
+On the deployment (second) server
+1. `git pull origin master` - loads `requirements.txt`
+1. `pip install —r requirements.txt` - build the environment.
+
+***
 ***
 ## Python Virtual Environment: venv
 ### What
