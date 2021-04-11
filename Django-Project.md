@@ -5,6 +5,10 @@ Main sources:
 * [Github files for the course](https://github.com/zappycode/portfolio-project)
 ***
 
+## Case Study (TL;DR version)
+See [Django Case Study - ProductHunt](Django-Case-Study-ProductHunt)
+***
+
 ## Install Python (+Django) Virtual Environment
 See [Python Virtual Environment](Python-Virtual-Environment)
 ***
