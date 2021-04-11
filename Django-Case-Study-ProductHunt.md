@@ -1,1 +1,0 @@
-# Django Case Study - ProductHunt
