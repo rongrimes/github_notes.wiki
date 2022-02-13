@@ -71,3 +71,11 @@ Link: [rongrimes.ca smugmug](http://rongrimes.ca)
 `![Github Unicorn](https://github.com/unicorn.png)`
 
 ***
+## Further Reading
+
+* [Markdown Cheat Sheet](https://www.markdownguide.org/cheat-sheet/)
+* [Markdown Basic Syntax](https://www.markdownguide.org/basic-syntax)
+* [Markdown Extended Syntax](https://www.markdownguide.org/extended-syntax)
+
+Also see:
+* [Markdown Tools](https://www.markdownguide.org/tools/)
